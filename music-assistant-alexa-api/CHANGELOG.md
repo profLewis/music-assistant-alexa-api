@@ -1,10 +1,10 @@
-## 1.3.6-pl.66
-
-- Peach Banana: asked on the Moon = the Moon - play, pause, stop and resume act on the Moon unless the chosen speaker already is the Moon (then its group too) - skill aad0bf8.
-
 ## 1.3.6-pl.67
 
 - Skill 7e30b52: alarm or timer - "set an alarm for 12 minutes (from now)" sets a timer instead of asking "What time?"; "a timer at 6:30" sets an alarm.
+
+## 1.3.6-pl.66
+
+- Peach Banana: asked on the Moon = the Moon - play, pause, stop and resume act on the Moon unless the chosen speaker already is the Moon (then its group too) - skill aad0bf8.
 
 ## 1.3.6-pl.65
 
