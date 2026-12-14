@@ -1,3 +1,7 @@
+## 1.3.6-pl.68
+
+- Skill a066631: "Alexa, Christmas" (and "Christmas music", "carols") with Peach Banana open plays Christmas instead of being heard as "be quiet".
+
 ## 1.3.6-pl.67
 
 - Skill 7e30b52: alarm or timer - "set an alarm for 12 minutes (from now)" sets a timer instead of asking "What time?"; "a timer at 6:30" sets an alarm.
